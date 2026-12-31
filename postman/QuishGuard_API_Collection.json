@@ -1,0 +1,116 @@
+{
+  "info": {
+    "_postman_id": "0bda08f4-9334-4b75-b41c-fc08cd2d509d",
+    "name": "QuishGuard Intercept - Current API",
+    "description": "StartFragment\n\nQuishGuard Intercept API Collection\n\nThis collection contains API requests used to test the current Flask backend.\n\n**Base URL:** [http://127.0.0.1:5000](http://127.0.0.1:5000)\n\n**Available requests:**\n\n1. GET / – Checks backend availability.\n    \n2. GET /not-a-route – Tests unknown route handling.\n    \n3. POST / – Tests unsupported HTTP method handling.\n    \n\nOnly the GET / endpoint is currently implemented. The remaining requests are negative testing cases.\n\nEndFragment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61140621",
+    "_collection_link": "https://go.postman.co/collection/61140621-0bda08f4-9334-4b75-b41c-fc08cd2d509d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01 - Backend Status",
+      "item": [
+        {
+          "name": "GET - Backend is running",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+                  "pm.test('Response body confirms backend is running', function () { pm.expect(pm.response.text()).to.eql('QuishGuard Intercept Backend is Running!'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                ""
+              ]
+            },
+            "description": "StartFragment\n\nChecks whether the QuishGuard Flask backend is running and accessible.\n\n**Method:** GET\n\n**Endpoint:** /\n\n**Expected Response:** 200 OK\n\n**Purpose:** Verifies that the backend server is active and responding to requests.\n\nEndFragment"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 - Routing Error Checks",
+      "item": [
+        {
+          "name": "GET - Unknown route (expect 404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Unknown route returns 404', function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/not-a-route",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "not-a-route"
+              ]
+            },
+            "description": "StartFragment\n\nChecks whether the backend correctly handles an invalid API route.\n\n**Method:** GET\n\n**Endpoint:** /not-a-route\n\n**Expected Response:** 404 Not Found\n\n**Purpose:** Verifies that the server returns an error when a requested route does not exist.\n\nEndFragment"
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Unsupported method on root (expect 405)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Unsupported method returns 405', function () { pm.response.to.have.status(405); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                ""
+              ]
+            },
+            "description": "StartFragment\n\nChecks whether the root endpoint rejects an unsupported HTTP method.\n\n**Method:** POST\n\n**Endpoint:** /\n\n**Expected Response:** 405 Method Not Allowed\n\n**Purpose:** Verifies that the root endpoint only accepts its supported HTTP method.\n\nEndFragment"
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000"
+    }
+  ]
+}

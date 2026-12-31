@@ -1,0 +1,14 @@
+{
+  "id": "4e2f7f0a-5f0b-4b0f-b9b2-a2f7c1a8b3e9",
+  "name": "QuishGuard Local",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_using": "Postman/11"
+}
