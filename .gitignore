@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# QuishGuard Intercept - Project Specific
+
+# Environment configuration
+.env.*
+!.env.example
+
+# Uploaded QR codes and temporary files
+uploads/*
+!uploads/.gitkeep
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
