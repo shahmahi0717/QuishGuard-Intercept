@@ -1,497 +1,71 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>QuishGuard Intercept | QR Security</title>
-
-    <meta name="description"
-        content="QuishGuard Intercept helps inspect QR codes and URLs before users visit suspicious destinations.">
-
-    <!-- Google Fonts -->
+    <meta name="description"  content="QuishGuard Intercept - AI-Assisted QR Code Security">
+    <title>QuishGuard Intercept | Home</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS File -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- JavaScript File -->
-    <script src="js/script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"  rel="stylesheet">
 </head>
-
 <body>
-
-    <!-- NAVBAR -->
-    <header class="navbar">
-
-        <a href="#home" class="logo">
-            <span class="logo-icon">Q</span>
-            <span>QuishGuard<span class="logo-highlight">.</span></span>
-        </a>
-
-        <button class="menu-toggle" id="menuToggle"
-            aria-label="Toggle navigation" aria-expanded="false">
-            ☰
-        </button>
-
-        <nav class="nav-links" id="navLinks">
-            <a href="#home" class="active">Home</a>
-            <a href="#how-it-works">How It Works</a>
-            <a href="#features">Features</a>
-            <a href="#about">About</a>
-        </nav>
-
-        <div class="nav-buttons">
-            <a href="login.html" class="login-btn">Login</a>
-            <a href="register.html" class="primary-btn small-btn">
-                Get Started
-            </a>
-        </div>
-
-    </header>
-
-
-    <main>
-
-        <!-- HERO SECTION -->
-        <section class="hero section" id="home">
-
-            <div class="hero-content">
-
-                <div class="small-label">
-                    <span class="status-dot"></span>
-                    SMART QR & URL SECURITY
-                </div>
-
-                <h1>
-                    Scan Smart.<br>
-                    <span>Stay Protected.</span>
-                </h1>
-
-                <p class="hero-description">
-                    Don't trust every QR code or link you see.
-                    QuishGuard Intercept examines suspicious URLs,
-                    hidden redirects and potential threats before
-                    you visit the destination.
+    <!-- MAIN CONTAINER -->
+    <main class="main-container">
+        <!-- HEADER SECTION -->
+        <header class="header">
+            <div class="brand-name">
+                QuishGuard <span>Intercept</span>
+            </div>
+        </header>
+        <!-- LOGIN AND REGISTER SECTION -->
+        <section class="auth-section">
+            <div class="auth-container">
+                <h1>Welcome to QuishGuard Intercept</h1>
+                <p class="auth-description">
+                    Your security starts here.
+                    Choose an option to continue.
                 </p>
-
-                <div class="hero-buttons">
-                    <a href="#quick-scan" class="primary-btn">
-                        Start Scanning →
+                <div class="auth-buttons">
+                    <a href="/login" class="login-btn">
+                        Login
                     </a>
-
-                    <a href="#how-it-works" class="secondary-btn">
-                        Explore How It Works
+                    <a href="/register" class="register-btn">
+                        Register
+                        <span>→</span>
                     </a>
                 </div>
-
-                <div class="hero-note">
-                    <span>✓</span>
-                    No direct website opening during initial inspection
-                </div>
-
             </div>
-
-
-            <!-- HERO VISUAL -->
-            <div class="hero-visual">
-
-                <div class="glow-circle"></div>
-
-                <div class="security-card">
-
-                    <div class="security-card-header">
-                        <span>SECURITY OVERVIEW</span>
-                        <span class="live-status">● Protected</span>
-                    </div>
-
-                    <div class="shield-icon">⬡</div>
-
-                    <h3>Smart Threat Detection</h3>
-
-                    <p>
-                        Multi-layered security inspection
-                        for safer digital interactions.
-                    </p>
-
-                    <div class="scan-line"></div>
-
-                    <div class="security-items">
-                        <div>
-                            <span class="check">✓</span>
-                            QR Code Inspection
-                        </div>
-
-                        <div>
-                            <span class="check">✓</span>
-                            URL Analysis
-                        </div>
-
-                        <div>
-                            <span class="check">✓</span>
-                            Redirect Detection
-                        </div>
-
-                        <div>
-                            <span class="check">✓</span>
-                            Risk Assessment
-                        </div>
-                    </div>
-
-                    <div class="security-footer">
-                        <span>QUISHGUARD INTERCEPT</span>
-                        <span>SECURITY FIRST</span>
-                    </div>
-
-                </div>
-
-            </div>
-
         </section>
-
-
-        <!-- QUICK SCAN SECTION -->
-        <section class="scan-section section" id="quick-scan">
-
-            <div class="section-heading">
-                <span class="small-label">QUICK SECURITY CHECK</span>
-
-                <h2>Check Before You <span>Trust</span></h2>
-
-                <p>
-                    Upload a QR code image or paste a website URL
-                    to begin a security check.
-                </p>
-            </div>
-
-
-            <div class="scan-container">
-
-                <!-- QR UPLOAD -->
-                <div class="scan-card">
-
-                    <div class="scan-icon">▦</div>
-
-                    <h3>Upload QR Code</h3>
-
-                    <p>
-                        Select a QR code image from your device.
-                    </p>
-
-                    <label for="qrFile" class="upload-area">
-
-                        <span class="upload-symbol">↑</span>
-
-                        <strong>Click to upload QR image</strong>
-
-                        <span>PNG, JPG or JPEG</span>
-
-                    </label>
-
-                    <input type="file" id="qrFile"
-                        accept="image/png,image/jpeg"
-                        hidden>
-
-                    <p id="fileName" class="file-name">
-                        No file selected
-                    </p>
-
-                    <button class="primary-btn full-btn" id="uploadBtn">
-                        Select QR Image
-                    </button>
-
-                </div>
-
-
-                <div class="or-divider">
-                    <span>OR</span>
-                </div>
-
-
-                <!-- URL INPUT -->
-                <div class="scan-card">
-
-                    <div class="scan-icon">↗</div>
-
-                    <h3>Paste Website URL</h3>
-
-                    <p>
-                        Enter a website address for inspection.
-                    </p>
-
-                    <label for="urlInput" class="input-label">
-                        Website URL
-                    </label>
-
-                    <input type="text"
-                        id="urlInput"
-                        placeholder="https://example.com"
-                        autocomplete="off"
-                        spellcheck="false">
-
-                    <p id="urlMessage" class="file-name">
-                        Your URL will remain inactive in this demo.
-                    </p>
-
-                    <button class="primary-btn full-btn" id="urlScanBtn">
-                        Check URL →
-                    </button>
-
-                </div>
-
-            </div>
-
-            <p class="scan-disclaimer">
-                <span>ⓘ</span>
-                This is an initial frontend demonstration.
-                Actual security analysis will be connected to the Flask backend.
-            </p>
-
-        </section>
-
-
-        <!-- HOW IT WORKS -->
-        <section class="section process-section" id="how-it-works">
-
-            <div class="section-heading">
-                <span class="small-label">OUR WORKFLOW</span>
-
-                <h2>How QuishGuard <span>Works</span></h2>
-
-                <p>
-                    A layered security process designed to inspect
-                    suspicious links before users visit them.
-                </p>
-            </div>
-
-            <div class="process-grid">
-
-                <div class="process-card">
-                    <span class="step-number">01</span>
-                    <div class="process-icon">▦</div>
-                    <h3>Scan or Input</h3>
-                    <p>
-                        Upload a QR code or paste a website URL.
-                    </p>
-                </div>
-
-                <div class="process-card">
-                    <span class="step-number">02</span>
-                    <div class="process-icon">⌕</div>
-                    <h3>URL Inspection</h3>
-                    <p>
-                        Decode, normalize and inspect the submitted link.
-                    </p>
-                </div>
-
-                <div class="process-card">
-                    <span class="step-number">03</span>
-                    <div class="process-icon">◈</div>
-                    <h3>Threat Detection</h3>
-                    <p>
-                        Examine redirects, attack patterns and suspicious
-                        website characteristics.
-                    </p>
-                </div>
-
-                <div class="process-card">
-                    <span class="step-number">04</span>
-                    <div class="process-icon">✓</div>
-                    <h3>Risk Assessment</h3>
-                    <p>
-                        Generate a risk score and security classification.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- FEATURES -->
-        <section class="section features-section" id="features">
-
-            <div class="section-heading">
-                <span class="small-label">SECURITY FEATURES</span>
-
-                <h2>Multiple Layers. <span>Better Protection.</span></h2>
-
-                <p>
-                    Different security modules work together
-                    to examine potential online threats.
-                </p>
-            </div>
-
-            <div class="features-grid">
-
-                <div class="feature-card">
-                    <div class="feature-icon">▦</div>
-                    <h3>QR Code Processing</h3>
-                    <p>
-                        Extract QR content without directly opening
-                        its destination.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">⌕</div>
-                    <h3>URL Normalization</h3>
-                    <p>
-                        Decode hidden encoding and remove
-                        unwanted URL characters.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">↗</div>
-                    <h3>Redirect Analysis</h3>
-                    <p>
-                        Inspect up to five redirect levels
-                        with network safety restrictions.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">⌘</div>
-                    <h3>SQLi & XSS Detection</h3>
-                    <p>
-                        Identify common SQL injection and
-                        cross-site scripting patterns.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">◈</div>
-                    <h3>ML & Anomaly Detection</h3>
-                    <p>
-                        Examine suspicious URL characteristics
-                        using machine learning and statistical checks.
-                    </p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">◎</div>
-                    <h3>Domain & Content Analysis</h3>
-                    <p>
-                        Examine domain information and suspicious
-                        website content.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- RISK CLASSIFICATION -->
-        <section class="section risk-section">
-
-            <div class="section-heading">
-                <span class="small-label">RISK CLASSIFICATION</span>
-
-                <h2>Understand Your <span>Security Result</span></h2>
-
-                <p>
-                    Every completed analysis will receive one
-                    of four security classifications.
-                </p>
-            </div>
-
-            <div class="risk-grid">
-
-                <div class="risk-card allow">
-                    <span class="risk-symbol">✓</span>
-                    <h3>Allow</h3>
-                    <p>No significant threats detected.</p>
-                </div>
-
-                <div class="risk-card warn">
-                    <span class="risk-symbol">!</span>
-                    <h3>Warn</h3>
-                    <p>Some suspicious characteristics found.</p>
-                </div>
-
-                <div class="risk-card quarantine">
-                    <span class="risk-symbol">Ⅱ</span>
-                    <h3>Quarantine</h3>
-                    <p>Requires further security review.</p>
-                </div>
-
-                <div class="risk-card block">
-                    <span class="risk-symbol">×</span>
-                    <h3>Block</h3>
-                    <p>Dangerous activity detected.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-        <section class="section about-section" id="about">
-
-            <div class="about-content">
-
-                <span class="small-label">ABOUT THE PROJECT</span>
-
+        <!-- ABOUT / SEE SECTION -->
+        <section class="see-section" id="about">
+            <div class="see-content">
                 <h2>
-                    Security Starts
-                    <span>Before You Open.</span>
+                    See how <span>QuishGuard Intercept</span> works.
                 </h2>
-
                 <p>
-                    QuishGuard Intercept is an AI-assisted QR
-                    and URL security inspection system. It aims
-                    to identify suspicious links, hidden redirects,
-                    malicious payloads and misleading website content
-                    before users interact with their destinations.
+                    QuishGuard Intercept is an AI-assisted QR code
+                    security system designed to identify suspicious
+                    QR codes, malicious URLs and potential phishing
+                    threats before users interact with them.
                 </p>
-
-                <a href="#quick-scan" class="primary-btn">
-                    Explore Security Check →
-                </a>
-
+                <p>
+                    Scan Smart. Stay Protected.
+                </p>
             </div>
-
         </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="footer-content">
-
-            <a href="#home" class="logo">
-                <span class="logo-icon">Q</span>
-                <span>QuishGuard<span class="logo-highlight">.</span></span>
-            </a>
-
+        <!-- FOOTER -->
+        <footer class="footer">
             <p>
-                Think before you scan. Stay protected online.
+                © <span id="currentYear"></span>
+                QuishGuard Intercept. All Rights Reserved.
             </p>
-
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#features">Features</a>
-                <a href="#about">About</a>
-            </div>
-
-        </div>
-
-        <div class="copyright">
-            © 2026 QuishGuard Intercept. All rights reserved.
-        </div>
-
-    </footer>
-
+        </footer>
+    </main>
+    <!-- JAVASCRIPT -->
+    <script src="../js/script.js"></script>
 </body>
 </html>
