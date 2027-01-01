@@ -22,7 +22,6 @@ This distinction is important: planned features below are project goals, not com
 
 ### Frontend
 - `frontend/html/index.html` contains the landing page and a visual quick-scan section.
-- The page describes QR image upload and URL submission controls, but the supplied ZIP does not contain the referenced `css/style.css` or `js/script.js`.
 - The HTML states that the current scan experience is an initial frontend demonstration and is not connected to the Flask backend.
 
 ### Configuration
