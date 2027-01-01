@@ -2,7 +2,6 @@
    QUISHGUARD INTERCEPT
    HOMEPAGE JAVASCRIPT
 ===================================== */
-// AUTOMATIC COPYRIGHT YEAR
 document.addEventListener("DOMContentLoaded", function () 
 {
     const yearElement = document.getElementById("currentYear");
