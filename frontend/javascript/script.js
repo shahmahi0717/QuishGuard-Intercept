@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function ()
         yearElement.textContent = new Date().getFullYear();
         }
 });
-// BUTTON CLICK EFFECT
+
 document.querySelectorAll(".login-btn, .register-btn")
 .forEach(function (button) 
 {
@@ -23,7 +23,7 @@ document.querySelectorAll(".login-btn, .register-btn")
             this.style.transform = ""; }, 150);
     });
 });
-// SMOOTH SCROLLING
+
 document.querySelectorAll('a[href^="#"]').forEach(function (link) 
 {
     link.addEventListener("click", function (event) 
